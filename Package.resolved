@@ -1,5 +1,5 @@
 {
-  "originHash" : "a77c26876d8af12dc9e2573c1e2264940a8aee4158601bcbb3ba5e4cc6e65a75",
+  "originHash" : "de18c11f719176dd95ea196dec4aed8de27eaacff201297b39fe9609bccf7457",
   "pins" : [
     {
       "identity" : "adjust_signature_sdk",
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tapp-so/Tapp-iOS.git",
       "state" : {
-        "revision" : "ebac24a4ff7eb35e5016c1a6ed3377c233457404",
-        "version" : "1.1.25"
+        "revision" : "0353581c6bed1cdd6a7f72d12a1afaf10edebcbc",
+        "version" : "1.1.26"
       }
     },
     {
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tapp-so/Tapp-Networking-iOS.git",
       "state" : {
-        "revision" : "16bdbc17e5a5a3a32f668754f322fff767315a1a",
-        "version" : "1.1.7"
+        "revision" : "2a93d221961a279c3b59e8849cfcff6be29d9f63",
+        "version" : "1.1.8"
       }
     }
   ],

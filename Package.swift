@@ -16,8 +16,8 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/adjust/ios_sdk.git", exact: "5.8.2"),
-        .package(url: "https://github.com/tapp-so/Tapp-Networking-iOS.git", exact: "1.1.7"),
-        .package(url: "https://github.com/tapp-so/Tapp-iOS.git", exact: "1.1.25"),
+        .package(url: "https://github.com/tapp-so/Tapp-Networking-iOS.git", exact: "1.1.8"),
+        .package(url: "https://github.com/tapp-so/Tapp-iOS.git", exact: "1.1.26"),
     ],
 
     targets: [
